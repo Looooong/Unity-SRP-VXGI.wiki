@@ -7,3 +7,5 @@
 
 
 * [[Installation]]
+
+* [[VXGI Research Resources]]
