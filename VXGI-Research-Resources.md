@@ -1,7 +1,7 @@
 
 ### Papers
 
-* [VXGI - Voxel Global Illumination](http://machinezero.github.io/post.html)
+* [machinezero VXGI - Voxel Global Illumination](http://machinezero.github.io/post.html)
 * 
 
 ### Videos
