@@ -1,8 +1,9 @@
 
 ### Papers
 
+* [NVidia VXGI slides](http://developer.download.nvidia.com/assets/events/GDC15/GEFORCE/VXGI_Dynamic_Global_Illumination_GDC15.pdf)
 * [machinezero VXGI - Voxel Global Illumination](http://machinezero.github.io/post.html)
-* 
+
 
 ### Videos
 
