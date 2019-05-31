@@ -17,3 +17,4 @@
 
 * [Voxel Cascades in Tommorow's Children](https://www.gamasutra.com/view/news/286023/Graphics_Deep_Dive_Cascaded_voxel_cone_tracing_in_The_Tomorrow_Children.php)  - ([GDC Valut video](https://www.gdcvault.com/play/1022428/The-Technology-of-The-Tomorrow)) ([GDC Presentation Slides](https://web.archive.org/web/20170406220829/http://fumufumu.q-games.com/archives/TheTechnologyOfTomorrowsChildrenFinal.pdf))
   * [Bent Normals and Cones in Screen Space](https://www.microsoft.com/en-us/research/wp-content/uploads/2012/02/oliverklehm.pdf)
+  * [Spherical Harmonics for Beginners | dickyjim](https://dickyjim.wordpress.com/2013/09/04/spherical-harmonics-for-beginners/)
