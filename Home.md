@@ -5,7 +5,5 @@
 * [Demo](https://youtu.be/cOHHuDeXhgw)
 * [Example project (legacy branch)](https://github.com/Looooong/Unity-SRP-VXGI/tree/legacy)
 
-* [Installation Tutorial](https://youtu.be/nACG_mtSUDo)
 
-
-[[Installation]]
+* [[Installation]]
