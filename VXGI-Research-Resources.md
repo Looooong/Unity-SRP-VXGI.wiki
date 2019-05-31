@@ -15,4 +15,4 @@
 
 ### Related Technologies
 
-* [Voxel Cascades in Tommorow's Children](https://www.gamasutra.com/view/news/286023/Graphics_Deep_Dive_Cascaded_voxel_cone_tracing_in_The_Tomorrow_Children.php)
+* [Voxel Cascades in Tommorow's Children](https://www.gamasutra.com/view/news/286023/Graphics_Deep_Dive_Cascaded_voxel_cone_tracing_in_The_Tomorrow_Children.php)  - ([GDC Valut video](https://www.gdcvault.com/play/1022428/The-Technology-of-The-Tomorrow))
