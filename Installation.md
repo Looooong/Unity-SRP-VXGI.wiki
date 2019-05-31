@@ -1,4 +1,6 @@
 
+* [Installation Tutorial Video](https://youtu.be/nACG_mtSUDo)
+
 # Installation with Source
 
 1. Visit the [Unity Old Versions Archive](https://unity3d.com/get-unity/download/archive), and download 2018.3.6  (2018.3.6f1). 
