@@ -7,6 +7,7 @@
 * [NVidia VXGI slides](http://developer.download.nvidia.com/assets/events/GDC15/GEFORCE/VXGI_Dynamic_Global_Illumination_GDC15.pdf)
 * [machinezero VXGI - Voxel Global Illumination](http://machinezero.github.io/post.html)
 * [Armory3d](https://armory3d.org/) - small open source game engine with VXGI ([github](https://github.com/armory3d/armory), [demo video](https://www.youtube.com/watch?v=8KavBpfLLtY))
+* [UE4 VXGI Integration Info Slides](https://www.dropbox.com/s/6ptemn6vbvx7bry/UE4_VXGI_Overview.pdf?dl=0)
 
 ### Videos
 
